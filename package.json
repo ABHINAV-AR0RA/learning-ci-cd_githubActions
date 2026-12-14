@@ -1,0 +1,22 @@
+{
+  "name": "learning-ci-cd_githubactions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "run" : "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ABHINAV-AR0RA/learning-ci-cd_githubActions.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ABHINAV-AR0RA/learning-ci-cd_githubActions/issues"
+  },
+  "homepage": "https://github.com/ABHINAV-AR0RA/learning-ci-cd_githubActions#readme"
+}
